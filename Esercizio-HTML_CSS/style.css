@@ -1,0 +1,27 @@
+
+h1, h2, h3{
+    color: white;
+    font-family: "Bebas Neue", sans-serif;
+}
+p{
+     font-family: "Roboto Mono", monospace;
+     
+}
+
+.text{
+    
+    background-image: url('Img\ 1000px.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+body{
+    background: linear-gradient(red, blue, green, yellow);
+}
+button:hover{
+    background-color: blueviolet;
+
+}
+h1:hover{
+    color: aqua;
+}
